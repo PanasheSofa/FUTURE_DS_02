@@ -1,7 +1,7 @@
 # 📊 TELCO CUSTOMER RETENTION & CHURN ANALYSIS
 
 ### Author: Panashe Sofa
-### This project was completed as part of the Data Science & Analytics Internship at Future Interns.
+#### This project was completed as part of the Data Science & Analytics Internship at Future Interns.
 
 ## 🚀 Project Overview
 This project analyzes customer churn for a telecommunications company using real-world subscription data. The goal is to help business teams understand why customers leave, which segments are most at risk, and what actions can improve customer retention.
@@ -22,8 +22,8 @@ This type of analysis is core to SaaS, fintech, and subscription-based businesse
 | Tool | Purpose |
 |----|---|
 | MySQL | Data cleaning and Analysis |
-| Power BI | Interactive dashboard, Data visualization,
-  Data modeling (DAX measures) and business storytelling |
+| Power BI | Interactive dashboard, Data visualization,and business storytelling |
+| DAX | Data modeling (DAX measures)  |
 | GitHub | Version control and portfolio sharing |
 
 ### 🧹 Data Cleaning (SQL)
@@ -34,7 +34,7 @@ This type of analysis is core to SaaS, fintech, and subscription-based businesse
 - Added ChargesGroup column to group customers by monthly charges
 - Added TenureGroup column to group customers by tenure length
 
-## 📈 Analysis Sumarry
+## 📈 Analysis Summary
 #### 1. Overall Churn Rate
    | Metric | Value |
    |---|---|
@@ -115,10 +115,10 @@ This project demonstrates:
 - Data storytelling through dashboards
 - Use of MySQL + Power BI integration
 
-## 👨‍💻 Author
+### 👨‍💻 Author
 Panashe Sofa
 
 Aspiring Data Analyst | 
 
-## ⭐ Final Note
+### ⭐ Final Note
 This project reflects practical analytics work used in real companies to improve retention, increase revenue, and support data-driven decision making.
